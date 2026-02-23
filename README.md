@@ -1,0 +1,1 @@
+# solidowrks-Marco-toolbox-auto
